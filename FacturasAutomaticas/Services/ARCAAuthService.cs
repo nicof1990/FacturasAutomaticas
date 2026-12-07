@@ -109,12 +109,20 @@ namespace FacturasAutomaticas.Services
             Encoding.UTF8,
             "text/xml");
 
-                var wsaaUrl =
-        _config["Arca:WsaaUrl"];
+                var url = "";
+
+                if (CertificadoStore.EsProduccion == true)
+                {
+                    url = _config["Arca:WsaaProdUrl"];
+                }
+                else
+                {
+                    url = _config["Arca:WsaaUrl"];
+                }
 
                 var response =
         await httpClient.PostAsync(
-            wsaaUrl,
+            url,
             content);
 
                 var responseXml =

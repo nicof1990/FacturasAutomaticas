@@ -8,10 +8,10 @@
             set;
         }
 
-        public static string? Password
+        public static Boolean? EsProduccion
         {
             get;
-            set;
+            set;    
         }
     }
 }

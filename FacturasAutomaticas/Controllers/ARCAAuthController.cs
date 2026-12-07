@@ -56,7 +56,7 @@ namespace FacturasAutomaticas.Controllers
         [HttpPost("certificado")]
         public async Task<IActionResult>
     SubirCertificado(
-        IFormFile archivo)
+        IFormFile archivo, [FromForm] bool produccion)
         {
             if (archivo == null ||
        archivo.Length == 0)
@@ -73,6 +73,8 @@ namespace FacturasAutomaticas.Controllers
 
             CertificadoStore.PfxBytes =
                 stream.ToArray();
+
+            CertificadoStore.EsProduccion = produccion;
 
             return Ok(
                 "Certificado cargado.");
