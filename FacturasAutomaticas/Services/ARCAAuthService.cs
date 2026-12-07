@@ -29,9 +29,18 @@ namespace FacturasAutomaticas.Services
                 Environment.GetEnvironmentVariable(
                     "ARCA_PFX_BASE64");
 
+            var base64 =
+    Environment.GetEnvironmentVariable(
+        "ARCA_PFX_BASE64")!
+    .Replace("\r", "")
+    .Replace("\n", "")
+    .Trim();
+
+            var bytes =
+                Convert.FromBase64String(base64);
+
             return new X509Certificate2(
-                Convert.FromBase64String(
-            pfxBase64!),
+                base64,
                 password,
                 X509KeyStorageFlags.Exportable);
         }
