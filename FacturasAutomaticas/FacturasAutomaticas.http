@@ -1,0 +1,6 @@
+@FacturasAutomaticas_HostAddress = http://localhost:5122
+
+GET {{FacturasAutomaticas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

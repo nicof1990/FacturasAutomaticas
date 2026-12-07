@@ -1,0 +1,188 @@
+﻿using FacturasAutomaticas.DTOs;
+using FacturasAutomaticas.Services.Interfaces;
+using Microsoft.AspNetCore.Http.Features;
+using Microsoft.AspNetCore.Http.HttpResults;
+using MTXCAServiceClient;
+using System.Text;
+
+namespace FacturasAutomaticas.Services
+{
+    public class ARCAService : IARCAService
+    {
+        private readonly IARCAAuthService _auth;
+        private readonly IConfiguration _configuration;
+
+        public ARCAService(
+            IARCAAuthService auth,
+            IConfiguration configuration)
+        {
+            _auth = auth;
+            _configuration = configuration;
+        }
+
+        public async Task<ComprobanteEmitidaResponse> EmitirFactura(ARCAFacturaRequest request)
+        {
+            var auth =
+        await _auth
+            .ObtenerTokenYSign();
+
+            var proximoNumero =
+                await ObtenerUltimoComprobante(
+                    request.PuntoVenta,
+                    request.TipoComprobante);
+
+            var subtotal =
+                request.Items.Sum(i =>
+        i.Cantidad * i.PrecioUnitario);
+
+            var iva =
+                Math.Round(
+                    subtotal * 0.21m,
+                    2);
+
+            var client =
+    new MTXCAServicePortTypeClient();
+
+            var item =
+        request.Items
+        .Select(i => new ItemType
+        {
+            descripcion = i.Descripcion,
+
+            cantidad = i.Cantidad,
+            cantidadSpecified = true,
+
+            precioUnitario = i.PrecioUnitario,
+            precioUnitarioSpecified = true,
+
+            codigoUnidadMedida = 7,
+
+            codigoCondicionIVA = 5,
+
+            unidadesMtx = 1,
+            unidadesMtxSpecified = true,
+
+            codigoMtx = "1",
+
+            importeItem =
+                i.Cantidad * i.PrecioUnitario,
+        })
+        .ToArray();
+
+            var importeGravado =
+    Math.Round(
+        request.Items.Sum(i =>
+            i.Cantidad * i.PrecioUnitario) / 1.21m,
+        2);
+
+            var importeIva =
+                Math.Round(
+                    request.Items.Sum(i =>
+                        i.Cantidad * i.PrecioUnitario) - importeGravado,
+                    2);
+
+            var soapRequest =
+                new autorizarComprobanteRequest
+                {
+                    authRequest = new AuthRequestType
+                    {
+                        token = auth.Token,
+                        sign = auth.Sign,
+                        cuitRepresentada = 20349485223
+                    },
+
+                    comprobanteCAERequest =
+                        new ComprobanteType
+                        {
+                            numeroPuntoVenta =
+                                request.PuntoVenta,
+
+                            codigoTipoComprobante =
+                                (short)request.TipoComprobante,
+
+                            numeroComprobante =
+                                proximoNumero,
+
+                            codigoMoneda =
+                                "PES",
+
+                            codigoConcepto = 1,
+
+                            importeSubtotal =
+                                importeGravado,
+
+                            importeTotal =
+                                request.ImpTotal,
+
+                            arrayItems =
+                            item,
+
+                            condicionIVAReceptorSpecified
+                                = true,
+                            condicionIVAReceptor =
+                                5,
+
+                            cotizacionMoneda =
+                                1,
+                            cotizacionMonedaSpecified =
+                                true,
+
+                            importeGravado =
+                                importeGravado,
+
+                            importeGravadoSpecified = true,
+
+                            arraySubtotalesIVA = [
+                                new SubtotalIVAType
+                                {
+                                    codigo = 5,
+                                    importe = importeIva
+                                }
+                                ]
+                        }
+                };
+
+            var comprobanteAutorizado = await client.autorizarComprobanteAsync(soapRequest);
+
+            var response = new ComprobanteEmitidaResponse();
+            //response.Error = comprobanteAutorizado.arrayErrores[0].ToString();
+            response.Cae = comprobanteAutorizado.comprobanteResponse.CAE;
+            response.NumeroComprobante = comprobanteAutorizado.comprobanteResponse.numeroComprobante;
+            response.VencimientoCae = comprobanteAutorizado.comprobanteResponse.fechaVencimientoCAE;
+
+            return response;
+        }
+
+        public async Task<long> ObtenerUltimoComprobante(int puntoVenta, int tipoComprobante)
+        {
+            var credenciales =
+                await _auth
+                    .ObtenerTokenYSign();
+
+            var client =
+            new MTXCAServiceClient.MTXCAServicePortTypeClient();
+
+            var request =
+                new consultarUltimoComprobanteAutorizadoRequest
+                {
+                    authRequest = new AuthRequestType
+                    {
+                        token = credenciales.Token,
+                        sign = credenciales.Sign,
+                        cuitRepresentada = 20349485223
+                    },
+
+                    consultaUltimoComprobanteAutorizadoRequest =
+                        new ConsultaUltimoComprobanteAutorizadoRequestType
+                        {
+                            codigoTipoComprobante = 6,
+                            numeroPuntoVenta = 1
+                        }
+                };
+
+            var result = await client.consultarUltimoComprobanteAutorizadoAsync(request);
+
+            return ++result.numeroComprobante;
+        }
+    }
+}

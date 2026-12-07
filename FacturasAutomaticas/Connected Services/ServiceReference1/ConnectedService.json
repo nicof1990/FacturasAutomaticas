@@ -1,0 +1,25 @@
+{
+  "ExtendedData": {
+    "inputs": [
+      "https://fwshomo.afip.gov.ar/wsmtxca/services/MTXCAService?wsdl"
+    ],
+    "collectionTypes": [
+      "System.Array",
+      "System.Collections.Generic.Dictionary`2"
+    ],
+    "namespaceMappings": [
+      "*, MTXCAServiceClient"
+    ],
+    "references": [
+      "Microsoft.AspNetCore.Authentication.Negotiate, {Microsoft.AspNetCore.Authentication.Negotiate, 10.0.15}",
+      "Microsoft.AspNetCore.OpenApi, {Microsoft.AspNetCore.OpenApi, 10.0.15}",
+      "Microsoft.OpenApi, {Microsoft.OpenApi, 2.13.0}",
+      "System.DirectoryServices.Protocols, {System.DirectoryServices.Protocols, 10.0.15}",
+      "System.Formats.Asn1, {System.Formats.Asn1, 11.0.0}",
+      "System.Security.Cryptography.Pkcs, {System.Security.Cryptography.Pkcs, 11.0.0}"
+    ],
+    "sync": true,
+    "targetFramework": "net10.0",
+    "typeReuseMode": "All"
+  }
+}
