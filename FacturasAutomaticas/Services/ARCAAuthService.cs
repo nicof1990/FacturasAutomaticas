@@ -25,12 +25,13 @@ namespace FacturasAutomaticas.Services
                 Environment.GetEnvironmentVariable(
                     "ARCA_PFX_PASSWORD");
 
-            var ruta = Path.Combine(
-        Directory.GetCurrentDirectory(), "certificados",
-        "certificado.pfx");
+            var pfxBase64 =
+                Environment.GetEnvironmentVariable(
+                    "ARCA_PFX_BASE64");
 
             return new X509Certificate2(
-                ruta,
+                Convert.FromBase64String(
+            pfxBase64!),
                 password,
                 X509KeyStorageFlags.Exportable);
         }
