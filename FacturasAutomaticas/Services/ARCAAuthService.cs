@@ -189,12 +189,12 @@ namespace FacturasAutomaticas.Services
                       .ToUnixTimeSeconds();
 
             string generationTime =
-                DateTime.Now
-                    .AddMinutes(-10)
+                DateTime.UtcNow
+                    .AddMinutes(-10).AddHours(-3)
                     .ToString("yyyy-MM-ddTHH:mm:ss");
 
             string expirationTime =
-                DateTime.Now
+                DateTime.UtcNow
                     .AddMinutes(10)
                     .ToString("yyyy-MM-ddTHH:mm:ss");
 
