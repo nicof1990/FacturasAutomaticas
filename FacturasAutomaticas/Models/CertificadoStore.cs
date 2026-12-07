@@ -8,10 +8,10 @@
             set;
         }
 
-        public static Boolean? EsProduccion
+        public static Boolean EsProduccion
         {
             get;
-            set;    
-        }
+            set;
+        } = false;
     }
 }

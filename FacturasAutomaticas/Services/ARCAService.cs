@@ -1,7 +1,9 @@
 ﻿using FacturasAutomaticas.DTOs;
+using FacturasAutomaticas.Models;
 using FacturasAutomaticas.Services.Interfaces;
 using Microsoft.AspNetCore.Http.Features;
 using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.AspNetCore.Mvc;
 using MTXCAServiceClient;
 using System.Text;
 
@@ -40,34 +42,70 @@ namespace FacturasAutomaticas.Services
                     subtotal * 0.21m,
                     2);
 
-            var client =
-    new MTXCAServicePortTypeClient();
+            dynamic client = CertificadoStore.EsProduccion ?
+                new WsmtxcaProd.MTXCAServicePortTypeClient() :
+                new MTXCAServiceClient.MTXCAServicePortTypeClient();
 
-            var item =
-        request.Items
-        .Select(i => new ItemType
-        {
-            descripcion = i.Descripcion,
+            dynamic item = CertificadoStore.EsProduccion ?
+                new WsmtxcaProd.ItemType() :
+                new MTXCAServiceClient.ItemType();
 
-            cantidad = i.Cantidad,
-            cantidadSpecified = true,
+            if (!CertificadoStore.EsProduccion)
+            {
+                item =
+                request.Items
+            .Select(i => new ItemType
+            {
+                descripcion = i.Descripcion,
 
-            precioUnitario = i.PrecioUnitario,
-            precioUnitarioSpecified = true,
+                cantidad = i.Cantidad,
+                cantidadSpecified = true,
 
-            codigoUnidadMedida = 7,
+                precioUnitario = i.PrecioUnitario,
+                precioUnitarioSpecified = true,
 
-            codigoCondicionIVA = 5,
+                codigoUnidadMedida = 7,
 
-            unidadesMtx = 1,
-            unidadesMtxSpecified = true,
+                codigoCondicionIVA = 5,
 
-            codigoMtx = "1",
+                unidadesMtx = 1,
+                unidadesMtxSpecified = true,
 
-            importeItem =
-                i.Cantidad * i.PrecioUnitario,
-        })
-        .ToArray();
+                codigoMtx = "1",
+
+                importeItem =
+                    i.Cantidad * i.PrecioUnitario,
+            })
+            .ToArray();
+            } 
+            else
+            {
+                item =
+                request.Items
+            .Select(i => new WsmtxcaProd.ItemType
+            {
+                descripcion = i.Descripcion,
+
+                cantidad = i.Cantidad,
+                cantidadSpecified = true,
+
+                precioUnitario = i.PrecioUnitario,
+                precioUnitarioSpecified = true,
+
+                codigoUnidadMedida = 7,
+
+                codigoCondicionIVA = 5,
+
+                unidadesMtx = 1,
+                unidadesMtxSpecified = true,
+
+                codigoMtx = "1",
+
+                importeItem =
+                    i.Cantidad * i.PrecioUnitario,
+            })
+            .ToArray();
+            }
 
             var importeGravado =
     Math.Round(
@@ -81,66 +119,135 @@ namespace FacturasAutomaticas.Services
                         i.Cantidad * i.PrecioUnitario) - importeGravado,
                     2);
 
-            var soapRequest =
-                new autorizarComprobanteRequest
-                {
-                    authRequest = new AuthRequestType
+            dynamic soapRequest = CertificadoStore.EsProduccion ?
+                new WsmtxcaProd.autorizarComprobanteRequest() :
+                new MTXCAServiceClient.autorizarComprobanteRequest();
+
+            if (!CertificadoStore.EsProduccion)
+            {
+                soapRequest =
+                    new MTXCAServiceClient.autorizarComprobanteRequest
                     {
-                        token = auth.Token,
-                        sign = auth.Sign,
-                        cuitRepresentada = 20349485223
-                    },
-
-                    comprobanteCAERequest =
-                        new ComprobanteType
+                        authRequest = new MTXCAServiceClient.AuthRequestType
                         {
-                            numeroPuntoVenta =
-                                request.PuntoVenta,
+                            token = auth.Token,
+                            sign = auth.Sign,
+                            cuitRepresentada = 20349485223
+                        },
 
-                            codigoTipoComprobante =
-                                (short)request.TipoComprobante,
+                        comprobanteCAERequest =
+                            new ComprobanteType
+                            {
+                                numeroPuntoVenta =
+                                    request.PuntoVenta,
 
-                            numeroComprobante =
-                                proximoNumero,
+                                codigoTipoComprobante =
+                                    (short)request.TipoComprobante,
 
-                            codigoMoneda =
-                                "PES",
+                                numeroComprobante =
+                                    proximoNumero,
 
-                            codigoConcepto = 1,
+                                codigoMoneda =
+                                    "PES",
 
-                            importeSubtotal =
-                                importeGravado,
+                                codigoConcepto = 1,
 
-                            importeTotal =
-                                request.ImpTotal,
+                                importeSubtotal =
+                                    importeGravado,
 
-                            arrayItems =
-                            item,
+                                importeTotal =
+                                    request.ImpTotal,
 
-                            condicionIVAReceptorSpecified
-                                = true,
-                            condicionIVAReceptor =
-                                5,
+                                arrayItems =
+                                item,
 
-                            cotizacionMoneda =
-                                1,
-                            cotizacionMonedaSpecified =
-                                true,
+                                condicionIVAReceptorSpecified
+                                    = true,
+                                condicionIVAReceptor =
+                                    5,
 
-                            importeGravado =
-                                importeGravado,
+                                cotizacionMoneda =
+                                    1,
+                                cotizacionMonedaSpecified =
+                                    true,
 
-                            importeGravadoSpecified = true,
+                                importeGravado =
+                                    importeGravado,
 
-                            arraySubtotalesIVA = [
-                                new SubtotalIVAType
+                                importeGravadoSpecified = true,
+
+                                arraySubtotalesIVA = [
+                                    new SubtotalIVAType
                                 {
                                     codigo = 5,
                                     importe = importeIva
                                 }
-                                ]
-                        }
-                };
+                                    ]
+                            }
+                    };
+            } else
+            {
+                soapRequest =
+                    new WsmtxcaProd.autorizarComprobanteRequest
+                    {
+                        authRequest = new WsmtxcaProd.AuthRequestType
+                        {
+                            token = auth.Token,
+                            sign = auth.Sign,
+                            cuitRepresentada = 20349485223
+                        },
+
+                        comprobanteCAERequest =
+                            new WsmtxcaProd.ComprobanteType
+                            {
+                                numeroPuntoVenta =
+                                    request.PuntoVenta,
+
+                                codigoTipoComprobante =
+                                    (short)request.TipoComprobante,
+
+                                numeroComprobante =
+                                    proximoNumero,
+
+                                codigoMoneda =
+                                    "PES",
+
+                                codigoConcepto = 1,
+
+                                importeSubtotal =
+                                    importeGravado,
+
+                                importeTotal =
+                                    request.ImpTotal,
+
+                                arrayItems =
+                                item,
+
+                                condicionIVAReceptorSpecified
+                                    = true,
+                                condicionIVAReceptor =
+                                    5,
+
+                                cotizacionMoneda =
+                                    1,
+                                cotizacionMonedaSpecified =
+                                    true,
+
+                                importeGravado =
+                                    importeGravado,
+
+                                importeGravadoSpecified = true,
+
+                                arraySubtotalesIVA = [
+                                    new WsmtxcaProd.SubtotalIVAType
+                                {
+                                    codigo = 5,
+                                    importe = importeIva
+                                }
+                                    ]
+                            }
+                    };
+            }
 
             var comprobanteAutorizado = await client.autorizarComprobanteAsync(soapRequest);
 
@@ -159,10 +266,39 @@ namespace FacturasAutomaticas.Services
                 await _auth
                     .ObtenerTokenYSign();
 
-            var client =
-            new MTXCAServiceClient.MTXCAServicePortTypeClient();
+            dynamic client =
+                CertificadoStore.EsProduccion
+                    ? new WsmtxcaProd.MTXCAServicePortTypeClient()
+                    : new MTXCAServiceClient.MTXCAServicePortTypeClient();
 
-            var request =
+            dynamic request =
+    CertificadoStore.EsProduccion
+        ? new WsmtxcaProd.MTXCAServicePortTypeClient()
+        : new MTXCAServiceClient.MTXCAServicePortTypeClient();
+
+            if (CertificadoStore.EsProduccion)
+            {
+                request =
+                new WsmtxcaProd.consultarUltimoComprobanteAutorizadoRequest
+                {
+                    authRequest = new WsmtxcaProd.AuthRequestType
+                    {
+                        token = credenciales.Token,
+                        sign = credenciales.Sign,
+                        cuitRepresentada = 20349485223
+                    },
+
+                    consultaUltimoComprobanteAutorizadoRequest =
+                        new WsmtxcaProd.ConsultaUltimoComprobanteAutorizadoRequestType
+                        {
+                            codigoTipoComprobante = 6,
+                            numeroPuntoVenta = 1
+                        }
+                };
+            }
+            else
+            {
+                request =
                 new consultarUltimoComprobanteAutorizadoRequest
                 {
                     authRequest = new AuthRequestType
@@ -179,6 +315,7 @@ namespace FacturasAutomaticas.Services
                             numeroPuntoVenta = 1
                         }
                 };
+            }
 
             var result = await client.consultarUltimoComprobanteAutorizadoAsync(request);
 
