@@ -12,14 +12,14 @@ namespace FacturasAutomaticas.Services
     public class ARCAService : IARCAService
     {
         private readonly IARCAAuthService _auth;
-        private readonly IConfiguration _configuration;
+        private readonly IConfiguration _config;
 
         public ARCAService(
             IARCAAuthService auth,
             IConfiguration configuration)
         {
             _auth = auth;
-            _configuration = configuration;
+            _config = configuration;
         }
 
         public async Task<ComprobanteEmitidaResponse> EmitirFactura(ARCAFacturaRequest request)
@@ -132,7 +132,7 @@ namespace FacturasAutomaticas.Services
                         {
                             token = auth.Token,
                             sign = auth.Sign,
-                            cuitRepresentada = 20124792321
+                            cuitRepresentada = _config["Arca:CUITRep"] == null ? 0 : long.Parse(_config["Arca:CUITRep"])
                         },
 
                         comprobanteCAERequest =
@@ -194,7 +194,7 @@ namespace FacturasAutomaticas.Services
                         {
                             token = auth.Token,
                             sign = auth.Sign,
-                            cuitRepresentada = 20124792321
+                            cuitRepresentada = _config["Arca:CUITRep"] == null ? 0 : long.Parse(_config["Arca:CUITRep"])
                         },
 
                         comprobanteCAERequest =
@@ -285,7 +285,7 @@ namespace FacturasAutomaticas.Services
                     {
                         token = credenciales.Token,
                         sign = credenciales.Sign,
-                        cuitRepresentada = 20124792321
+                        cuitRepresentada = _config["Arca:CUITRep"] == null ? 0 : long.Parse(_config["Arca:CUITRep"])
                     },
 
                     consultaUltimoComprobanteAutorizadoRequest =
@@ -305,7 +305,7 @@ namespace FacturasAutomaticas.Services
                     {
                         token = credenciales.Token,
                         sign = credenciales.Sign,
-                        cuitRepresentada = 20124792321
+                        cuitRepresentada = _config["Arca:CUITRep"] == null ? 0 : long.Parse(_config["Arca:CUITRep"])
                     },
 
                     consultaUltimoComprobanteAutorizadoRequest =
