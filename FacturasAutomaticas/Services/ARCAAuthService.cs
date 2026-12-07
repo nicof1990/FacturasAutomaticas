@@ -1,4 +1,5 @@
 ﻿using FacturasAutomaticas.DTOs;
+using FacturasAutomaticas.Models;
 using Microsoft.AspNetCore.Http.HttpResults;
 using System.Net.Sockets;
 using System.Security.Cryptography.Pkcs;
@@ -25,24 +26,19 @@ namespace FacturasAutomaticas.Services
                 Environment.GetEnvironmentVariable(
                     "ARCA_PFX_PASSWORD");
 
-            var pfxBase64 =
-                Environment.GetEnvironmentVariable(
-                    "ARCA_PFX_BASE64");
+            if (CertificadoStore.PfxBytes == null)
+            {
+                throw new Exception(
+                    "No hay certificado cargado.");
+            }
 
-            var base64 =
-    Environment.GetEnvironmentVariable(
-        "ARCA_PFX_BASE64")!
-    .Replace("\r", "")
-    .Replace("\n", "")
-    .Trim();
+            var certificado =
+                new X509Certificate2(
+                    CertificadoStore.PfxBytes,
+                    password,
+                    X509KeyStorageFlags.Exportable);
 
-            var bytes =
-                Convert.FromBase64String(base64);
-
-            return new X509Certificate2(
-                base64,
-                password,
-                X509KeyStorageFlags.Exportable);
+            return certificado;
         }
 
         private string CrearSoapLoginCms(

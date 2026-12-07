@@ -1,4 +1,5 @@
-﻿using FacturasAutomaticas.Services;
+﻿using FacturasAutomaticas.Models;
+using FacturasAutomaticas.Services;
 using FacturasAutomaticas.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
@@ -58,34 +59,23 @@ namespace FacturasAutomaticas.Controllers
         IFormFile archivo)
         {
             if (archivo == null ||
-                archivo.Length == 0)
+       archivo.Length == 0)
             {
                 return BadRequest(
                     "Archivo inválido.");
             }
 
-            var carpeta =
-                Path.Combine(
-                    Directory.GetCurrentDirectory(),
-                    "certificados");
-
-            Directory.CreateDirectory(
-                carpeta);
-
-            var ruta =
-                Path.Combine(
-                    carpeta,
-                    "certificado.pfx");
-
             using var stream =
-                new FileStream(
-                    ruta,
-                    FileMode.Create);
+                new MemoryStream();
 
             await archivo.CopyToAsync(
                 stream);
 
-            return Ok();
+            CertificadoStore.PfxBytes =
+                stream.ToArray();
+
+            return Ok(
+                "Certificado cargado.");
         }
     }
 }
