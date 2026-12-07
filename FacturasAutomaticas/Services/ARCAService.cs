@@ -132,7 +132,7 @@ namespace FacturasAutomaticas.Services
                         {
                             token = auth.Token,
                             sign = auth.Sign,
-                            cuitRepresentada = 20349485223
+                            cuitRepresentada = 20124792321
                         },
 
                         comprobanteCAERequest =
@@ -194,7 +194,7 @@ namespace FacturasAutomaticas.Services
                         {
                             token = auth.Token,
                             sign = auth.Sign,
-                            cuitRepresentada = 20349485223
+                            cuitRepresentada = 20124792321
                         },
 
                         comprobanteCAERequest =
@@ -285,7 +285,7 @@ namespace FacturasAutomaticas.Services
                     {
                         token = credenciales.Token,
                         sign = credenciales.Sign,
-                        cuitRepresentada = 20349485223
+                        cuitRepresentada = 20124792321
                     },
 
                     consultaUltimoComprobanteAutorizadoRequest =
@@ -305,7 +305,7 @@ namespace FacturasAutomaticas.Services
                     {
                         token = credenciales.Token,
                         sign = credenciales.Sign,
-                        cuitRepresentada = 20349485223
+                        cuitRepresentada = 20124792321
                     },
 
                     consultaUltimoComprobanteAutorizadoRequest =
