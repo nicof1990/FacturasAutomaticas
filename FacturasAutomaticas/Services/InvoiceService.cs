@@ -54,9 +54,6 @@ namespace FacturasAutomaticas.Interfaces
                         ARCAConstants.PuntoVenta,
                         ARCAConstants.FacturaB);
 
-            long siguienteComprobante =
-                ultimoComprobante + 1;
-
             var arcaItems =
                 request.Items
                     .Select(x =>
@@ -91,7 +88,7 @@ namespace FacturasAutomaticas.Interfaces
                     TipoComprobante = ARCAConstants.FacturaB,
 
                     NumeroComprobante =
-                        siguienteComprobante,
+                        ultimoComprobante,
 
                     FechaComprobante =
                         DateTime.Today,

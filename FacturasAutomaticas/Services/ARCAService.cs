@@ -311,7 +311,7 @@ namespace FacturasAutomaticas.Services
                     consultaUltimoComprobanteAutorizadoRequest =
                         new WsmtxcaProd.ConsultaUltimoComprobanteAutorizadoRequestType
                         {
-                            codigoTipoComprobante = 6,
+                            codigoTipoComprobante = ARCAConstants.FacturaB,
                             numeroPuntoVenta = ARCAConstants.PuntoVenta
                         }
                 };
@@ -331,7 +331,7 @@ namespace FacturasAutomaticas.Services
                     consultaUltimoComprobanteAutorizadoRequest =
                         new ConsultaUltimoComprobanteAutorizadoRequestType
                         {
-                            codigoTipoComprobante = 6,
+                            codigoTipoComprobante = ARCAConstants.FacturaB,
                             numeroPuntoVenta = ARCAConstants.PuntoVenta
                         }
                 };
