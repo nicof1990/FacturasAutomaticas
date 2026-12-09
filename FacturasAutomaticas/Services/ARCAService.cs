@@ -46,6 +46,11 @@ namespace FacturasAutomaticas.Services
                 new WsmtxcaProd.MTXCAServicePortTypeClient() :
                 new MTXCAServiceClient.MTXCAServicePortTypeClient();
 
+                client.Endpoint.Binding.SendTimeout = TimeSpan.FromMinutes(5);
+                client.Endpoint.Binding.ReceiveTimeout = TimeSpan.FromMinutes(5);
+                client.Endpoint.Binding.OpenTimeout = TimeSpan.FromMinutes(5);
+                client.Endpoint.Binding.CloseTimeout = TimeSpan.FromMinutes(5);
+
             dynamic item = CertificadoStore.EsProduccion ?
                 new WsmtxcaProd.ItemType() :
                 new MTXCAServiceClient.ItemType();
