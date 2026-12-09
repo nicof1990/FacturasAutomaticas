@@ -29,11 +29,6 @@ namespace FacturasAutomaticas.Services
         await _auth
             .ObtenerTokenYSign();
 
-            var proximoNumero =
-                await ObtenerUltimoComprobante(
-                    ARCAConstants.PuntoVenta,
-                    ARCAConstants.FacturaB);
-
             var subtotal =
                 request.Items.Sum(i =>
         i.Cantidad * i.PrecioUnitario);
@@ -151,7 +146,7 @@ namespace FacturasAutomaticas.Services
                                     (short)ARCAConstants.FacturaB,
 
                                 numeroComprobante =
-                                    proximoNumero,
+                                    request.NumeroComprobante,
 
                                 codigoMoneda =
                                     "PES",
@@ -213,7 +208,7 @@ namespace FacturasAutomaticas.Services
                                     (short)ARCAConstants.FacturaB,
 
                                 numeroComprobante =
-                                    proximoNumero,
+                                    request.NumeroComprobante,
 
                                 codigoMoneda =
                                     "PES",
