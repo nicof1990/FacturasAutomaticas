@@ -258,7 +258,7 @@ namespace FacturasAutomaticas.Services
 
             var response = new ComprobanteEmitidaResponse();
 
-            var errors = comprobanteAutorizado.arrayErrores?.FirstOrDefault();
+            var errors = comprobanteAutorizado.arrayErrores?[0];
 
             if (errors != null)
             {
