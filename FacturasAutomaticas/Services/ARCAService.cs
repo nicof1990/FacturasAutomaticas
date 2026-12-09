@@ -124,6 +124,7 @@ namespace FacturasAutomaticas.Services
                 new WsmtxcaProd.autorizarComprobanteRequest() :
                 new MTXCAServiceClient.autorizarComprobanteRequest();
 
+            
             if (!CertificadoStore.EsProduccion)
             {
                 soapRequest =
@@ -251,6 +252,8 @@ namespace FacturasAutomaticas.Services
             }
 
             Console.WriteLine(soapRequest);
+
+            Console.WriteLine(soapRequest.autorizarComprobanteRequest.ComprobanteType.numeroPuntoVenta);
             
             var comprobanteAutorizado = await client.autorizarComprobanteAsync(soapRequest);
 
