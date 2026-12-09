@@ -253,7 +253,7 @@ namespace FacturasAutomaticas.Services
 
             Console.WriteLine(soapRequest);
 
-            Console.WriteLine(soapRequest.autorizarComprobanteRequest.ComprobanteType.numeroPuntoVenta);
+            Console.WriteLine(soapRequest.ComprobanteType.numeroPuntoVenta);
             
             var comprobanteAutorizado = await client.autorizarComprobanteAsync(soapRequest);
 
