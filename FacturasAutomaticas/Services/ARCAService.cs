@@ -248,7 +248,6 @@ namespace FacturasAutomaticas.Services
                             }
                     };
             }
-            Console.WriteLn(soapRequest);
             
             var comprobanteAutorizado = await client.autorizarComprobanteAsync(soapRequest);
 
