@@ -261,7 +261,8 @@ namespace FacturasAutomaticas.Services
             Console.WriteLine(comprobanteAutorizado);
 
             var response = new ComprobanteEmitidaResponse();
-            //response.Error = comprobanteAutorizado.arrayErrores[0].ToString();
+            response.Error = comprobanteAutorizado.arrayErrores[0].ToString();
+            Console.WriteLine(response.Error);
             response.Cae = comprobanteAutorizado.comprobanteResponse.CAE;
             response.NumeroComprobante = comprobanteAutorizado.comprobanteResponse.numeroComprobante;
             response.VencimientoCae = comprobanteAutorizado.comprobanteResponse.fechaVencimientoCAE;
