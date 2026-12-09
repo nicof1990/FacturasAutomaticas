@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 using MTXCAServiceClient;
 using System.Text;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace FacturasAutomaticas.Services
 {
@@ -144,7 +145,7 @@ namespace FacturasAutomaticas.Services
                             new ComprobanteType
                             {
                                 numeroPuntoVenta =
-                                    request.PuntoVenta,
+                                    ARCAConstants.PuntoVenta,
 
                                 codigoTipoComprobante =
                                     (short)ARCAConstants.FacturaB,
@@ -261,8 +262,17 @@ namespace FacturasAutomaticas.Services
             Console.WriteLine(comprobanteAutorizado);
 
             var response = new ComprobanteEmitidaResponse();
-            response.Error = comprobanteAutorizado.arrayErrores[0].ToString();
-            Console.WriteLine(response.Error);
+
+            var errors = comprobanteAutorizado.arrayErrores?.FirstOrDefault();
+
+            if (errors != null)
+            {
+                foreach (var p in errors.GetType().GetProperties())
+                {
+                    Console.WriteLine($"{p.Name}: {p.GetValue(errors)}");
+                }
+            }
+
             response.Cae = comprobanteAutorizado.comprobanteResponse.CAE;
             response.NumeroComprobante = comprobanteAutorizado.comprobanteResponse.numeroComprobante;
             response.VencimientoCae = comprobanteAutorizado.comprobanteResponse.fechaVencimientoCAE;
