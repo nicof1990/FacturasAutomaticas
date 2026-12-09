@@ -2,7 +2,7 @@
 {
     public static class ARCAConstants
     {
-        public const int PuntoVenta = 1;
+        public const int PuntoVenta = 3;
 
         public const int FacturaB = 6;
 
