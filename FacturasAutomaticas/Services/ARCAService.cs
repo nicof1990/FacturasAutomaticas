@@ -147,7 +147,7 @@ namespace FacturasAutomaticas.Services
                                     request.PuntoVenta,
 
                                 codigoTipoComprobante =
-                                    (short)request.TipoComprobante,
+                                    (short)ARCAConstants.FacturaB,
 
                                 numeroComprobante =
                                     proximoNumero,
@@ -209,7 +209,7 @@ namespace FacturasAutomaticas.Services
                                     ARCAConstants.PuntoVenta,
 
                                 codigoTipoComprobante =
-                                    (short)request.TipoComprobante,
+                                    (short)ARCAConstants.FacturaB,
 
                                 numeroComprobante =
                                     proximoNumero,
