@@ -313,7 +313,7 @@ namespace FacturasAutomaticas.Services
                         new ConsultaUltimoComprobanteAutorizadoRequestType
                         {
                             codigoTipoComprobante = 6,
-                            numeroPuntoVenta = 1
+                            numeroPuntoVenta = ARCAConstants.PuntoVenta
                         }
                 };
             }
