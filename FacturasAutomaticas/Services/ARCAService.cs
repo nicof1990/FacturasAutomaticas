@@ -201,7 +201,7 @@ namespace FacturasAutomaticas.Services
                             new WsmtxcaProd.ComprobanteType
                             {
                                 numeroPuntoVenta =
-                                    request.PuntoVenta,
+                                    ARCAConstants.PuntoVenta,
 
                                 codigoTipoComprobante =
                                     (short)request.TipoComprobante,
