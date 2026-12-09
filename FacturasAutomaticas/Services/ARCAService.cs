@@ -31,7 +31,7 @@ namespace FacturasAutomaticas.Services
             var proximoNumero =
                 await ObtenerUltimoComprobante(
                     ARCAConstants.PuntoVenta,
-                    request.TipoComprobante);
+                    ARCAConstants.FacturaB);
 
             var subtotal =
                 request.Items.Sum(i =>
