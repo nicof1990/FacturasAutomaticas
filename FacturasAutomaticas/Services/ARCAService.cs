@@ -128,11 +128,26 @@ namespace FacturasAutomaticas.Services
                     ? new WSFEV1Prod.FECAERequest()
                     : new WSFEV1Homo.FECAERequest();
 
-      
+            caeRequest.FeCabReq = cab;
 
-            var response = new ComprobanteEmitidaResponse();
+            caeRequest.FeDetReq =
+                new[]
+                {
+        det
+                };
 
-            var errors = comprobanteAutorizado.arrayErrores?.FirstOrDefault();
+            requestBody.FeCAEReq =
+                caeRequest;
+
+            soapRequest.Body =
+                requestBody;
+
+            var response =
+                await client.FECAESolicitarAsync(
+                    soapRequest);
+
+
+            var errors = response.arrayErrores?.FirstOrDefault();
 
             if (errors != null)
             {
@@ -142,9 +157,9 @@ namespace FacturasAutomaticas.Services
                 }
             }
 
-            response.Cae = response.comprobanteResponse.CAE;
-            response.NumeroComprobante = response.comprobanteResponse.numeroComprobante;
-            response.VencimientoCae = response.comprobanteResponse.fechaVencimientoCAE;
+            response.Cae = response.response.CAE;
+            response.NumeroComprobante = response.response.numeroComprobante;
+            response.VencimientoCae = response.response.fechaVencimientoCAE;
 
             return response;
         }

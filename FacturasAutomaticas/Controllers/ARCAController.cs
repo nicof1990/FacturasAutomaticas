@@ -22,7 +22,7 @@ namespace FacturasAutomaticas.Controllers
             var ultimo =
                 await _arca
                     .ObtenerUltimoComprobante(
-                        1,
+                        4,
                         6);
 
             return Ok(ultimo);
