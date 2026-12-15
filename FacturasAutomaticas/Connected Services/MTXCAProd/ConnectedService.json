@@ -8,7 +8,7 @@
       "System.Collections.Generic.Dictionary`2"
     ],
     "namespaceMappings": [
-      "*, WsmtxcaProd"
+      "*, MTXCAProd"
     ],
     "references": [
       "Microsoft.AspNetCore.Authentication.Negotiate, {Microsoft.AspNetCore.Authentication.Negotiate, 10.0.15}",

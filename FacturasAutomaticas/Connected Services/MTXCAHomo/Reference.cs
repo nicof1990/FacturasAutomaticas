@@ -7,7 +7,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace WsmtxcaProd
+namespace MTXCAHomo
 {
     
     
@@ -36,173 +36,173 @@ namespace WsmtxcaProd
     }
     
     [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ServiceModel.ServiceContractAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", ConfigurationName="WsmtxcaProd.MTXCAServicePortType")]
+    [System.ServiceModel.ServiceContractAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", ConfigurationName="MTXCAHomo.MTXCAServicePortType")]
     public interface MTXCAServicePortType
     {
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/dummy", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/dummy", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/dummy", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.dummyResponse> dummyAsync(WsmtxcaProd.dummyRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.dummyResponse> dummyAsync(MTXCAHomo.dummyRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/autorizarComprobante", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/autorizarComprobante", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/autorizarComprobante", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.autorizarComprobanteResponse> autorizarComprobanteAsync(WsmtxcaProd.autorizarComprobanteRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.autorizarComprobanteResponse> autorizarComprobanteAsync(MTXCAHomo.autorizarComprobanteRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/solicitarCAEA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/solicitarCAEA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/solicitarCAEA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.solicitarCAEAResponse> solicitarCAEAAsync(WsmtxcaProd.solicitarCAEARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.solicitarCAEAResponse> solicitarCAEAAsync(MTXCAHomo.solicitarCAEARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarComprobanteCAEA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarComprobanteCAEA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarComprobanteCAEA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.informarComprobanteCAEAResponse> informarComprobanteCAEAAsync(WsmtxcaProd.informarComprobanteCAEARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.informarComprobanteCAEAResponse> informarComprobanteCAEAAsync(MTXCAHomo.informarComprobanteCAEARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarUltimoComprobanteAutoriz" +
             "ado", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarUltimoComprobanteAutoriz" +
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarUltimoComprobanteAutoriz" +
             "ado", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarUltimoComprobanteAutorizadoResponse> consultarUltimoComprobanteAutorizadoAsync(WsmtxcaProd.consultarUltimoComprobanteAutorizadoRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarUltimoComprobanteAutorizadoResponse> consultarUltimoComprobanteAutorizadoAsync(MTXCAHomo.consultarUltimoComprobanteAutorizadoRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarComprobante", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarComprobante", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarComprobante", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarComprobanteResponse> consultarComprobanteAsync(WsmtxcaProd.consultarComprobanteRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarComprobanteResponse> consultarComprobanteAsync(MTXCAHomo.consultarComprobanteRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposComprobante", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposComprobante", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposComprobante", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposComprobanteResponse> consultarTiposComprobanteAsync(WsmtxcaProd.consultarTiposComprobanteRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarTiposComprobanteResponse> consultarTiposComprobanteAsync(MTXCAHomo.consultarTiposComprobanteRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposDocumento", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposDocumento", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposDocumento", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposDocumentoResponse> consultarTiposDocumentoAsync(WsmtxcaProd.consultarTiposDocumentoRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarTiposDocumentoResponse> consultarTiposDocumentoAsync(MTXCAHomo.consultarTiposDocumentoRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarAlicuotasIVA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarAlicuotasIVA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarAlicuotasIVA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarAlicuotasIVAResponse> consultarAlicuotasIVAAsync(WsmtxcaProd.consultarAlicuotasIVARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarAlicuotasIVAResponse> consultarAlicuotasIVAAsync(MTXCAHomo.consultarAlicuotasIVARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCondicionesIVA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCondicionesIVA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCondicionesIVA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarCondicionesIVAResponse> consultarCondicionesIVAAsync(WsmtxcaProd.consultarCondicionesIVARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarCondicionesIVAResponse> consultarCondicionesIVAAsync(MTXCAHomo.consultarCondicionesIVARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarMonedas", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarMonedas", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarMonedas", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarMonedasResponse> consultarMonedasAsync(WsmtxcaProd.consultarMonedasRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarMonedasResponse> consultarMonedasAsync(MTXCAHomo.consultarMonedasRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCotizacionMoneda", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCotizacionMoneda", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCotizacionMoneda", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarCotizacionMonedaResponse> consultarCotizacionMonedaAsync(WsmtxcaProd.consultarCotizacionMonedaRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarCotizacionMonedaResponse> consultarCotizacionMonedaAsync(MTXCAHomo.consultarCotizacionMonedaRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarUnidadesMedida", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarUnidadesMedida", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarUnidadesMedida", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarUnidadesMedidaResponse> consultarUnidadesMedidaAsync(WsmtxcaProd.consultarUnidadesMedidaRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarUnidadesMedidaResponse> consultarUnidadesMedidaAsync(MTXCAHomo.consultarUnidadesMedidaRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposTributo", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposTributo", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposTributo", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposTributoResponse> consultarTiposTributoAsync(WsmtxcaProd.consultarTiposTributoRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarTiposTributoResponse> consultarTiposTributoAsync(MTXCAHomo.consultarTiposTributoRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVenta", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVenta", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVenta", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarPuntosVentaResponse> consultarPuntosVentaAsync(WsmtxcaProd.consultarPuntosVentaRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarPuntosVentaResponse> consultarPuntosVentaAsync(MTXCAHomo.consultarPuntosVentaRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVentaCAE", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVentaCAE", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVentaCAE", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarPuntosVentaCAEResponse> consultarPuntosVentaCAEAsync(WsmtxcaProd.consultarPuntosVentaCAERequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarPuntosVentaCAEResponse> consultarPuntosVentaCAEAsync(MTXCAHomo.consultarPuntosVentaCAERequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVentaCAEA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVentaCAEA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPuntosVentaCAEA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarPuntosVentaCAEAResponse> consultarPuntosVentaCAEAAsync(WsmtxcaProd.consultarPuntosVentaCAEARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarPuntosVentaCAEAResponse> consultarPuntosVentaCAEAAsync(MTXCAHomo.consultarPuntosVentaCAEARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarCAEANoUtilizado", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarCAEANoUtilizado", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarCAEANoUtilizado", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.informarCAEANoUtilizadoResponse> informarCAEANoUtilizadoAsync(WsmtxcaProd.informarCAEANoUtilizadoRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.informarCAEANoUtilizadoResponse> informarCAEANoUtilizadoAsync(MTXCAHomo.informarCAEANoUtilizadoRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarCAEANoUtilizadoPtoVta", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarCAEANoUtilizadoPtoVta", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarCAEANoUtilizadoPtoVta", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.informarCAEANoUtilizadoPtoVtaResponse> informarCAEANoUtilizadoPtoVtaAsync(WsmtxcaProd.informarCAEANoUtilizadoPtoVtaRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.informarCAEANoUtilizadoPtoVtaResponse> informarCAEANoUtilizadoPtoVtaAsync(MTXCAHomo.informarCAEANoUtilizadoPtoVtaRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPtosVtaCAEANoInformados", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPtosVtaCAEANoInformados", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarPtosVtaCAEANoInformados", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarPtosVtaCAEANoInformadosResponse> consultarPtosVtaCAEANoInformadosAsync(WsmtxcaProd.consultarPtosVtaCAEANoInformadosRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarPtosVtaCAEANoInformadosResponse> consultarPtosVtaCAEANoInformadosAsync(MTXCAHomo.consultarPtosVtaCAEANoInformadosRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCAEA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCAEA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCAEA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarCAEAResponse> consultarCAEAAsync(WsmtxcaProd.consultarCAEARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarCAEAResponse> consultarCAEAAsync(MTXCAHomo.consultarCAEARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCAEAEntreFechas", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCAEAEntreFechas", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCAEAEntreFechas", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarCAEAEntreFechasResponse> consultarCAEAEntreFechasAsync(WsmtxcaProd.consultarCAEAEntreFechasRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarCAEAEntreFechasResponse> consultarCAEAEntreFechasAsync(MTXCAHomo.consultarCAEAEntreFechasRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/autorizarAjusteIVA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/autorizarAjusteIVA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/autorizarAjusteIVA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.autorizarAjusteIVAResponse> autorizarAjusteIVAAsync(WsmtxcaProd.autorizarAjusteIVARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.autorizarAjusteIVAResponse> autorizarAjusteIVAAsync(MTXCAHomo.autorizarAjusteIVARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarAjusteIVACAEA", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarAjusteIVACAEA", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/informarAjusteIVACAEA", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.informarAjusteIVACAEAResponse> informarAjusteIVACAEAAsync(WsmtxcaProd.informarAjusteIVACAEARequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.informarAjusteIVACAEAResponse> informarAjusteIVACAEAAsync(MTXCAHomo.informarAjusteIVACAEARequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposDatosAdicionales", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposDatosAdicionales", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarTiposDatosAdicionales", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposDatosAdicionalesResponse> consultarTiposDatosAdicionalesAsync(WsmtxcaProd.consultarTiposDatosAdicionalesRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarTiposDatosAdicionalesResponse> consultarTiposDatosAdicionalesAsync(MTXCAHomo.consultarTiposDatosAdicionalesRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarActividadesVigentes", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarActividadesVigentes", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarActividadesVigentes", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarActividadesVigentesResponse> consultarActividadesVigentesAsync(WsmtxcaProd.consultarActividadesVigentesRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarActividadesVigentesResponse> consultarActividadesVigentesAsync(MTXCAHomo.consultarActividadesVigentesRequest request);
         
         // CODEGEN: Generating message contract since the operation has multiple return values.
         [System.ServiceModel.OperationContractAttribute(Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCondicionesIVAReceptor", ReplyAction="*")]
-        [System.ServiceModel.FaultContractAttribute(typeof(WsmtxcaProd.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCondicionesIVAReceptor", Name="exceptionResponse")]
+        [System.ServiceModel.FaultContractAttribute(typeof(MTXCAHomo.ExceptionResponseType), Action="http://impl.service.wsmtxca.afip.gov.ar/service/consultarCondicionesIVAReceptor", Name="exceptionResponse")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<WsmtxcaProd.consultarCondicionesIVAReceptorResponse> consultarCondicionesIVAReceptorAsync(WsmtxcaProd.consultarCondicionesIVAReceptorRequest request);
+        System.Threading.Tasks.Task<MTXCAHomo.consultarCondicionesIVAReceptorResponse> consultarCondicionesIVAReceptorAsync(MTXCAHomo.consultarCondicionesIVAReceptorRequest request);
     }
     
     [System.Diagnostics.DebuggerStepThroughAttribute()]
@@ -2063,17 +2063,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteType comprobanteCAERequest;
+        public MTXCAHomo.ComprobanteType comprobanteCAERequest;
         
         public autorizarComprobanteRequest()
         {
         }
         
-        public autorizarComprobanteRequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ComprobanteType comprobanteCAERequest)
+        public autorizarComprobanteRequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ComprobanteType comprobanteCAERequest)
         {
             this.authRequest = authRequest;
             this.comprobanteCAERequest = comprobanteCAERequest;
@@ -2088,31 +2088,31 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ResultadoSimpleType resultado;
+        public MTXCAHomo.ResultadoSimpleType resultado;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteCAEResponseType comprobanteResponse;
+        public MTXCAHomo.ComprobanteCAEResponseType comprobanteResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones;
+        public MTXCAHomo.CodigoDescripcionType[] arrayObservaciones;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=3)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=4)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public autorizarComprobanteResponse()
         {
         }
         
-        public autorizarComprobanteResponse(WsmtxcaProd.ResultadoSimpleType resultado, WsmtxcaProd.ComprobanteCAEResponseType comprobanteResponse, WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public autorizarComprobanteResponse(MTXCAHomo.ResultadoSimpleType resultado, MTXCAHomo.ComprobanteCAEResponseType comprobanteResponse, MTXCAHomo.CodigoDescripcionType[] arrayObservaciones, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.resultado = resultado;
             this.comprobanteResponse = comprobanteResponse;
@@ -2307,17 +2307,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.SolicitudCAEAType solicitudCAEA;
+        public MTXCAHomo.SolicitudCAEAType solicitudCAEA;
         
         public solicitarCAEARequest()
         {
         }
         
-        public solicitarCAEARequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.SolicitudCAEAType solicitudCAEA)
+        public solicitarCAEARequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.SolicitudCAEAType solicitudCAEA)
         {
             this.authRequest = authRequest;
             this.solicitudCAEA = solicitudCAEA;
@@ -2332,22 +2332,22 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CAEAResponseType CAEAResponse;
+        public MTXCAHomo.CAEAResponseType CAEAResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public solicitarCAEAResponse()
         {
         }
         
-        public solicitarCAEAResponse(WsmtxcaProd.CAEAResponseType CAEAResponse, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public solicitarCAEAResponse(MTXCAHomo.CAEAResponseType CAEAResponse, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.CAEAResponse = CAEAResponse;
             this.arrayErrores = arrayErrores;
@@ -2435,17 +2435,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteType comprobanteCAEARequest;
+        public MTXCAHomo.ComprobanteType comprobanteCAEARequest;
         
         public informarComprobanteCAEARequest()
         {
         }
         
-        public informarComprobanteCAEARequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ComprobanteType comprobanteCAEARequest)
+        public informarComprobanteCAEARequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ComprobanteType comprobanteCAEARequest)
         {
             this.authRequest = authRequest;
             this.comprobanteCAEARequest = comprobanteCAEARequest;
@@ -2460,7 +2460,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ResultadoSimpleType resultado;
+        public MTXCAHomo.ResultadoSimpleType resultado;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, DataType="date")]
@@ -2468,27 +2468,27 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteCAEAResponseType comprobanteCAEAResponse;
+        public MTXCAHomo.ComprobanteCAEAResponseType comprobanteCAEAResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=3)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones;
+        public MTXCAHomo.CodigoDescripcionType[] arrayObservaciones;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=4)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=5)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public informarComprobanteCAEAResponse()
         {
         }
         
-        public informarComprobanteCAEAResponse(WsmtxcaProd.ResultadoSimpleType resultado, System.DateTime fechaProceso, WsmtxcaProd.ComprobanteCAEAResponseType comprobanteCAEAResponse, WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public informarComprobanteCAEAResponse(MTXCAHomo.ResultadoSimpleType resultado, System.DateTime fechaProceso, MTXCAHomo.ComprobanteCAEAResponseType comprobanteCAEAResponse, MTXCAHomo.CodigoDescripcionType[] arrayObservaciones, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.resultado = resultado;
             this.fechaProceso = fechaProceso;
@@ -2547,17 +2547,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ConsultaUltimoComprobanteAutorizadoRequestType consultaUltimoComprobanteAutorizadoRequest;
+        public MTXCAHomo.ConsultaUltimoComprobanteAutorizadoRequestType consultaUltimoComprobanteAutorizadoRequest;
         
         public consultarUltimoComprobanteAutorizadoRequest()
         {
         }
         
-        public consultarUltimoComprobanteAutorizadoRequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ConsultaUltimoComprobanteAutorizadoRequestType consultaUltimoComprobanteAutorizadoRequest)
+        public consultarUltimoComprobanteAutorizadoRequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ConsultaUltimoComprobanteAutorizadoRequestType consultaUltimoComprobanteAutorizadoRequest)
         {
             this.authRequest = authRequest;
             this.consultaUltimoComprobanteAutorizadoRequest = consultaUltimoComprobanteAutorizadoRequest;
@@ -2577,17 +2577,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarUltimoComprobanteAutorizadoResponse()
         {
         }
         
-        public consultarUltimoComprobanteAutorizadoResponse(long numeroComprobante, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarUltimoComprobanteAutorizadoResponse(long numeroComprobante, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.numeroComprobante = numeroComprobante;
             this.arrayErrores = arrayErrores;
@@ -2659,17 +2659,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ConsultaComprobanteRequestType consultaComprobanteRequest;
+        public MTXCAHomo.ConsultaComprobanteRequestType consultaComprobanteRequest;
         
         public consultarComprobanteRequest()
         {
         }
         
-        public consultarComprobanteRequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ConsultaComprobanteRequestType consultaComprobanteRequest)
+        public consultarComprobanteRequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ConsultaComprobanteRequestType consultaComprobanteRequest)
         {
             this.authRequest = authRequest;
             this.consultaComprobanteRequest = consultaComprobanteRequest;
@@ -2684,27 +2684,27 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteType comprobante;
+        public MTXCAHomo.ComprobanteType comprobante;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones;
+        public MTXCAHomo.CodigoDescripcionType[] arrayObservaciones;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=3)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarComprobanteResponse()
         {
         }
         
-        public consultarComprobanteResponse(WsmtxcaProd.ComprobanteType comprobante, WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarComprobanteResponse(MTXCAHomo.ComprobanteType comprobante, MTXCAHomo.CodigoDescripcionType[] arrayObservaciones, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.comprobante = comprobante;
             this.arrayObservaciones = arrayObservaciones;
@@ -2721,13 +2721,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarTiposComprobanteRequest()
         {
         }
         
-        public consultarTiposComprobanteRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarTiposComprobanteRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -2742,17 +2742,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayTiposComprobante;
+        public MTXCAHomo.CodigoDescripcionType[] arrayTiposComprobante;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarTiposComprobanteResponse()
         {
         }
         
-        public consultarTiposComprobanteResponse(WsmtxcaProd.CodigoDescripcionType[] arrayTiposComprobante, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarTiposComprobanteResponse(MTXCAHomo.CodigoDescripcionType[] arrayTiposComprobante, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayTiposComprobante = arrayTiposComprobante;
             this.evento = evento;
@@ -2767,13 +2767,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarTiposDocumentoRequest()
         {
         }
         
-        public consultarTiposDocumentoRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarTiposDocumentoRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -2788,17 +2788,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayTiposDocumento;
+        public MTXCAHomo.CodigoDescripcionType[] arrayTiposDocumento;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarTiposDocumentoResponse()
         {
         }
         
-        public consultarTiposDocumentoResponse(WsmtxcaProd.CodigoDescripcionType[] arrayTiposDocumento, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarTiposDocumentoResponse(MTXCAHomo.CodigoDescripcionType[] arrayTiposDocumento, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayTiposDocumento = arrayTiposDocumento;
             this.evento = evento;
@@ -2813,13 +2813,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarAlicuotasIVARequest()
         {
         }
         
-        public consultarAlicuotasIVARequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarAlicuotasIVARequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -2834,17 +2834,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayAlicuotasIVA;
+        public MTXCAHomo.CodigoDescripcionType[] arrayAlicuotasIVA;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarAlicuotasIVAResponse()
         {
         }
         
-        public consultarAlicuotasIVAResponse(WsmtxcaProd.CodigoDescripcionType[] arrayAlicuotasIVA, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarAlicuotasIVAResponse(MTXCAHomo.CodigoDescripcionType[] arrayAlicuotasIVA, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayAlicuotasIVA = arrayAlicuotasIVA;
             this.evento = evento;
@@ -2859,13 +2859,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarCondicionesIVARequest()
         {
         }
         
-        public consultarCondicionesIVARequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarCondicionesIVARequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -2880,17 +2880,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayCondicionesIVA;
+        public MTXCAHomo.CodigoDescripcionType[] arrayCondicionesIVA;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarCondicionesIVAResponse()
         {
         }
         
-        public consultarCondicionesIVAResponse(WsmtxcaProd.CodigoDescripcionType[] arrayCondicionesIVA, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarCondicionesIVAResponse(MTXCAHomo.CodigoDescripcionType[] arrayCondicionesIVA, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayCondicionesIVA = arrayCondicionesIVA;
             this.evento = evento;
@@ -2945,13 +2945,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarMonedasRequest()
         {
         }
         
-        public consultarMonedasRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarMonedasRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -2966,17 +2966,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionStringType[] arrayMonedas;
+        public MTXCAHomo.CodigoDescripcionStringType[] arrayMonedas;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarMonedasResponse()
         {
         }
         
-        public consultarMonedasResponse(WsmtxcaProd.CodigoDescripcionStringType[] arrayMonedas, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarMonedasResponse(MTXCAHomo.CodigoDescripcionStringType[] arrayMonedas, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayMonedas = arrayMonedas;
             this.evento = evento;
@@ -2991,7 +2991,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
@@ -3005,7 +3005,7 @@ namespace WsmtxcaProd
         {
         }
         
-        public consultarCotizacionMonedaRequest(WsmtxcaProd.AuthRequestType authRequest, string codigoMoneda, System.DateTime fechaCotizacion)
+        public consultarCotizacionMonedaRequest(MTXCAHomo.AuthRequestType authRequest, string codigoMoneda, System.DateTime fechaCotizacion)
         {
             this.authRequest = authRequest;
             this.codigoMoneda = codigoMoneda;
@@ -3026,17 +3026,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarCotizacionMonedaResponse()
         {
         }
         
-        public consultarCotizacionMonedaResponse(decimal cotizacionMoneda, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarCotizacionMonedaResponse(decimal cotizacionMoneda, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.cotizacionMoneda = cotizacionMoneda;
             this.arrayErrores = arrayErrores;
@@ -3052,13 +3052,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarUnidadesMedidaRequest()
         {
         }
         
-        public consultarUnidadesMedidaRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarUnidadesMedidaRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3073,17 +3073,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayUnidadesMedida;
+        public MTXCAHomo.CodigoDescripcionType[] arrayUnidadesMedida;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarUnidadesMedidaResponse()
         {
         }
         
-        public consultarUnidadesMedidaResponse(WsmtxcaProd.CodigoDescripcionType[] arrayUnidadesMedida, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarUnidadesMedidaResponse(MTXCAHomo.CodigoDescripcionType[] arrayUnidadesMedida, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayUnidadesMedida = arrayUnidadesMedida;
             this.evento = evento;
@@ -3098,13 +3098,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarTiposTributoRequest()
         {
         }
         
-        public consultarTiposTributoRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarTiposTributoRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3119,17 +3119,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayTiposTributo;
+        public MTXCAHomo.CodigoDescripcionType[] arrayTiposTributo;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarTiposTributoResponse()
         {
         }
         
-        public consultarTiposTributoResponse(WsmtxcaProd.CodigoDescripcionType[] arrayTiposTributo, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarTiposTributoResponse(MTXCAHomo.CodigoDescripcionType[] arrayTiposTributo, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayTiposTributo = arrayTiposTributo;
             this.evento = evento;
@@ -3216,13 +3216,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarPuntosVentaRequest()
         {
         }
         
-        public consultarPuntosVentaRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarPuntosVentaRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3237,17 +3237,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("puntoVenta", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta;
+        public MTXCAHomo.PuntoVentaType[] arrayPuntosVenta;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarPuntosVentaResponse()
         {
         }
         
-        public consultarPuntosVentaResponse(WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarPuntosVentaResponse(MTXCAHomo.PuntoVentaType[] arrayPuntosVenta, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayPuntosVenta = arrayPuntosVenta;
             this.evento = evento;
@@ -3262,13 +3262,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarPuntosVentaCAERequest()
         {
         }
         
-        public consultarPuntosVentaCAERequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarPuntosVentaCAERequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3283,17 +3283,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("puntoVenta", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta;
+        public MTXCAHomo.PuntoVentaType[] arrayPuntosVenta;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarPuntosVentaCAEResponse()
         {
         }
         
-        public consultarPuntosVentaCAEResponse(WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarPuntosVentaCAEResponse(MTXCAHomo.PuntoVentaType[] arrayPuntosVenta, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayPuntosVenta = arrayPuntosVenta;
             this.evento = evento;
@@ -3308,13 +3308,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarPuntosVentaCAEARequest()
         {
         }
         
-        public consultarPuntosVentaCAEARequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarPuntosVentaCAEARequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3329,17 +3329,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("puntoVenta", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta;
+        public MTXCAHomo.PuntoVentaType[] arrayPuntosVenta;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarPuntosVentaCAEAResponse()
         {
         }
         
-        public consultarPuntosVentaCAEAResponse(WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarPuntosVentaCAEAResponse(MTXCAHomo.PuntoVentaType[] arrayPuntosVenta, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayPuntosVenta = arrayPuntosVenta;
             this.evento = evento;
@@ -3354,7 +3354,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
@@ -3364,7 +3364,7 @@ namespace WsmtxcaProd
         {
         }
         
-        public informarCAEANoUtilizadoRequest(WsmtxcaProd.AuthRequestType authRequest, long CAEA)
+        public informarCAEANoUtilizadoRequest(MTXCAHomo.AuthRequestType authRequest, long CAEA)
         {
             this.authRequest = authRequest;
             this.CAEA = CAEA;
@@ -3379,7 +3379,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ResultadoSimpleType resultado;
+        public MTXCAHomo.ResultadoSimpleType resultado;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, DataType="date")]
@@ -3392,17 +3392,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=3)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=4)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public informarCAEANoUtilizadoResponse()
         {
         }
         
-        public informarCAEANoUtilizadoResponse(WsmtxcaProd.ResultadoSimpleType resultado, System.DateTime fechaProceso, long CAEA, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public informarCAEANoUtilizadoResponse(MTXCAHomo.ResultadoSimpleType resultado, System.DateTime fechaProceso, long CAEA, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.resultado = resultado;
             this.fechaProceso = fechaProceso;
@@ -3420,7 +3420,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
@@ -3434,7 +3434,7 @@ namespace WsmtxcaProd
         {
         }
         
-        public informarCAEANoUtilizadoPtoVtaRequest(WsmtxcaProd.AuthRequestType authRequest, long CAEA, int numeroPuntoVenta)
+        public informarCAEANoUtilizadoPtoVtaRequest(MTXCAHomo.AuthRequestType authRequest, long CAEA, int numeroPuntoVenta)
         {
             this.authRequest = authRequest;
             this.CAEA = CAEA;
@@ -3450,7 +3450,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ResultadoSimpleType resultado;
+        public MTXCAHomo.ResultadoSimpleType resultado;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, DataType="date")]
@@ -3467,17 +3467,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=4)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=5)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public informarCAEANoUtilizadoPtoVtaResponse()
         {
         }
         
-        public informarCAEANoUtilizadoPtoVtaResponse(WsmtxcaProd.ResultadoSimpleType resultado, System.DateTime fechaProceso, long CAEA, int numeroPuntoVenta, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public informarCAEANoUtilizadoPtoVtaResponse(MTXCAHomo.ResultadoSimpleType resultado, System.DateTime fechaProceso, long CAEA, int numeroPuntoVenta, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.resultado = resultado;
             this.fechaProceso = fechaProceso;
@@ -3496,7 +3496,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
@@ -3506,7 +3506,7 @@ namespace WsmtxcaProd
         {
         }
         
-        public consultarPtosVtaCAEANoInformadosRequest(WsmtxcaProd.AuthRequestType authRequest, long CAEA)
+        public consultarPtosVtaCAEANoInformadosRequest(MTXCAHomo.AuthRequestType authRequest, long CAEA)
         {
             this.authRequest = authRequest;
             this.CAEA = CAEA;
@@ -3522,22 +3522,22 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("puntoVenta", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta;
+        public MTXCAHomo.PuntoVentaType[] arrayPuntosVenta;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarPtosVtaCAEANoInformadosResponse()
         {
         }
         
-        public consultarPtosVtaCAEANoInformadosResponse(WsmtxcaProd.PuntoVentaType[] arrayPuntosVenta, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarPtosVtaCAEANoInformadosResponse(MTXCAHomo.PuntoVentaType[] arrayPuntosVenta, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayPuntosVenta = arrayPuntosVenta;
             this.arrayErrores = arrayErrores;
@@ -3553,7 +3553,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
@@ -3563,7 +3563,7 @@ namespace WsmtxcaProd
         {
         }
         
-        public consultarCAEARequest(WsmtxcaProd.AuthRequestType authRequest, long CAEA)
+        public consultarCAEARequest(MTXCAHomo.AuthRequestType authRequest, long CAEA)
         {
             this.authRequest = authRequest;
             this.CAEA = CAEA;
@@ -3578,22 +3578,22 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CAEAResponseType CAEAResponse;
+        public MTXCAHomo.CAEAResponseType CAEAResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarCAEAResponse()
         {
         }
         
-        public consultarCAEAResponse(WsmtxcaProd.CAEAResponseType CAEAResponse, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarCAEAResponse(MTXCAHomo.CAEAResponseType CAEAResponse, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.CAEAResponse = CAEAResponse;
             this.arrayErrores = arrayErrores;
@@ -3609,7 +3609,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, DataType="date")]
@@ -3623,7 +3623,7 @@ namespace WsmtxcaProd
         {
         }
         
-        public consultarCAEAEntreFechasRequest(WsmtxcaProd.AuthRequestType authRequest, System.DateTime fechaDesde, System.DateTime fechaHasta)
+        public consultarCAEAEntreFechasRequest(MTXCAHomo.AuthRequestType authRequest, System.DateTime fechaDesde, System.DateTime fechaHasta)
         {
             this.authRequest = authRequest;
             this.fechaDesde = fechaDesde;
@@ -3640,22 +3640,22 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("CAEAResponse", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CAEAResponseType[] arrayCAEAResponse;
+        public MTXCAHomo.CAEAResponseType[] arrayCAEAResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarCAEAEntreFechasResponse()
         {
         }
         
-        public consultarCAEAEntreFechasResponse(WsmtxcaProd.CAEAResponseType[] arrayCAEAResponse, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarCAEAEntreFechasResponse(MTXCAHomo.CAEAResponseType[] arrayCAEAResponse, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayCAEAResponse = arrayCAEAResponse;
             this.arrayErrores = arrayErrores;
@@ -3671,17 +3671,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteType comprobanteCAERequest;
+        public MTXCAHomo.ComprobanteType comprobanteCAERequest;
         
         public autorizarAjusteIVARequest()
         {
         }
         
-        public autorizarAjusteIVARequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ComprobanteType comprobanteCAERequest)
+        public autorizarAjusteIVARequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ComprobanteType comprobanteCAERequest)
         {
             this.authRequest = authRequest;
             this.comprobanteCAERequest = comprobanteCAERequest;
@@ -3696,31 +3696,31 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ResultadoSimpleType resultado;
+        public MTXCAHomo.ResultadoSimpleType resultado;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteCAEResponseType comprobanteResponse;
+        public MTXCAHomo.ComprobanteCAEResponseType comprobanteResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones;
+        public MTXCAHomo.CodigoDescripcionType[] arrayObservaciones;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=3)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=4)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public autorizarAjusteIVAResponse()
         {
         }
         
-        public autorizarAjusteIVAResponse(WsmtxcaProd.ResultadoSimpleType resultado, WsmtxcaProd.ComprobanteCAEResponseType comprobanteResponse, WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public autorizarAjusteIVAResponse(MTXCAHomo.ResultadoSimpleType resultado, MTXCAHomo.ComprobanteCAEResponseType comprobanteResponse, MTXCAHomo.CodigoDescripcionType[] arrayObservaciones, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.resultado = resultado;
             this.comprobanteResponse = comprobanteResponse;
@@ -3738,17 +3738,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteType comprobanteCAEARequest;
+        public MTXCAHomo.ComprobanteType comprobanteCAEARequest;
         
         public informarAjusteIVACAEARequest()
         {
         }
         
-        public informarAjusteIVACAEARequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ComprobanteType comprobanteCAEARequest)
+        public informarAjusteIVACAEARequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ComprobanteType comprobanteCAEARequest)
         {
             this.authRequest = authRequest;
             this.comprobanteCAEARequest = comprobanteCAEARequest;
@@ -3763,7 +3763,7 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ResultadoSimpleType resultado;
+        public MTXCAHomo.ResultadoSimpleType resultado;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified, DataType="date")]
@@ -3771,27 +3771,27 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ComprobanteCAEAResponseType comprobanteCAEAResponse;
+        public MTXCAHomo.ComprobanteCAEAResponseType comprobanteCAEAResponse;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=3)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones;
+        public MTXCAHomo.CodigoDescripcionType[] arrayObservaciones;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=4)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=5)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public informarAjusteIVACAEAResponse()
         {
         }
         
-        public informarAjusteIVACAEAResponse(WsmtxcaProd.ResultadoSimpleType resultado, System.DateTime fechaProceso, WsmtxcaProd.ComprobanteCAEAResponseType comprobanteCAEAResponse, WsmtxcaProd.CodigoDescripcionType[] arrayObservaciones, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public informarAjusteIVACAEAResponse(MTXCAHomo.ResultadoSimpleType resultado, System.DateTime fechaProceso, MTXCAHomo.ComprobanteCAEAResponseType comprobanteCAEAResponse, MTXCAHomo.CodigoDescripcionType[] arrayObservaciones, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.resultado = resultado;
             this.fechaProceso = fechaProceso;
@@ -3810,13 +3810,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarTiposDatosAdicionalesRequest()
         {
         }
         
-        public consultarTiposDatosAdicionalesRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarTiposDatosAdicionalesRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3831,17 +3831,17 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayTiposDatosAdicionales;
+        public MTXCAHomo.CodigoDescripcionType[] arrayTiposDatosAdicionales;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarTiposDatosAdicionalesResponse()
         {
         }
         
-        public consultarTiposDatosAdicionalesResponse(WsmtxcaProd.CodigoDescripcionType[] arrayTiposDatosAdicionales, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarTiposDatosAdicionalesResponse(MTXCAHomo.CodigoDescripcionType[] arrayTiposDatosAdicionales, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayTiposDatosAdicionales = arrayTiposDatosAdicionales;
             this.evento = evento;
@@ -3912,13 +3912,13 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         public consultarActividadesVigentesRequest()
         {
         }
         
-        public consultarActividadesVigentesRequest(WsmtxcaProd.AuthRequestType authRequest)
+        public consultarActividadesVigentesRequest(MTXCAHomo.AuthRequestType authRequest)
         {
             this.authRequest = authRequest;
         }
@@ -3933,22 +3933,22 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("actividad", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.ActividadVigenteType[] arrayActividades;
+        public MTXCAHomo.ActividadVigenteType[] arrayActividades;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarActividadesVigentesResponse()
         {
         }
         
-        public consultarActividadesVigentesResponse(WsmtxcaProd.ActividadVigenteType[] arrayActividades, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarActividadesVigentesResponse(MTXCAHomo.ActividadVigenteType[] arrayActividades, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayActividades = arrayActividades;
             this.arrayErrores = arrayErrores;
@@ -3988,17 +3988,17 @@ namespace WsmtxcaProd
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.AuthRequestType authRequest;
+        public MTXCAHomo.AuthRequestType authRequest;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.ConsultaCondicionesIVARequestType consultaCondicionesIVAReceptorRequest;
+        public MTXCAHomo.ConsultaCondicionesIVARequestType consultaCondicionesIVAReceptorRequest;
         
         public consultarCondicionesIVAReceptorRequest()
         {
         }
         
-        public consultarCondicionesIVAReceptorRequest(WsmtxcaProd.AuthRequestType authRequest, WsmtxcaProd.ConsultaCondicionesIVARequestType consultaCondicionesIVAReceptorRequest)
+        public consultarCondicionesIVAReceptorRequest(MTXCAHomo.AuthRequestType authRequest, MTXCAHomo.ConsultaCondicionesIVARequestType consultaCondicionesIVAReceptorRequest)
         {
             this.authRequest = authRequest;
             this.consultaCondicionesIVAReceptorRequest = consultaCondicionesIVAReceptorRequest;
@@ -4014,22 +4014,22 @@ namespace WsmtxcaProd
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=0)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayCondicionesIVAReceptor;
+        public MTXCAHomo.CodigoDescripcionType[] arrayCondicionesIVAReceptor;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=1)]
         [System.Xml.Serialization.XmlArrayAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
         [System.Xml.Serialization.XmlArrayItemAttribute("codigoDescripcion", Form=System.Xml.Schema.XmlSchemaForm.Unqualified, IsNullable=false)]
-        public WsmtxcaProd.CodigoDescripcionType[] arrayErrores;
+        public MTXCAHomo.CodigoDescripcionType[] arrayErrores;
         
         [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://impl.service.wsmtxca.afip.gov.ar/service/", Order=2)]
         [System.Xml.Serialization.XmlElementAttribute(Form=System.Xml.Schema.XmlSchemaForm.Unqualified)]
-        public WsmtxcaProd.CodigoDescripcionType evento;
+        public MTXCAHomo.CodigoDescripcionType evento;
         
         public consultarCondicionesIVAReceptorResponse()
         {
         }
         
-        public consultarCondicionesIVAReceptorResponse(WsmtxcaProd.CodigoDescripcionType[] arrayCondicionesIVAReceptor, WsmtxcaProd.CodigoDescripcionType[] arrayErrores, WsmtxcaProd.CodigoDescripcionType evento)
+        public consultarCondicionesIVAReceptorResponse(MTXCAHomo.CodigoDescripcionType[] arrayCondicionesIVAReceptor, MTXCAHomo.CodigoDescripcionType[] arrayErrores, MTXCAHomo.CodigoDescripcionType evento)
         {
             this.arrayCondicionesIVAReceptor = arrayCondicionesIVAReceptor;
             this.arrayErrores = arrayErrores;
@@ -4038,13 +4038,13 @@ namespace WsmtxcaProd
     }
     
     [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    public interface MTXCAServicePortTypeChannel : WsmtxcaProd.MTXCAServicePortType, System.ServiceModel.IClientChannel
+    public interface MTXCAServicePortTypeChannel : MTXCAHomo.MTXCAServicePortType, System.ServiceModel.IClientChannel
     {
     }
     
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    public partial class MTXCAServicePortTypeClient : System.ServiceModel.ClientBase<WsmtxcaProd.MTXCAServicePortType>, WsmtxcaProd.MTXCAServicePortType
+    public partial class MTXCAServicePortTypeClient : System.ServiceModel.ClientBase<MTXCAHomo.MTXCAServicePortType>, MTXCAHomo.MTXCAServicePortType
     {
         
         /// <summary>
@@ -4087,137 +4087,137 @@ namespace WsmtxcaProd
         {
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.dummyResponse> dummyAsync(WsmtxcaProd.dummyRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.dummyResponse> dummyAsync(MTXCAHomo.dummyRequest request)
         {
             return base.Channel.dummyAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.autorizarComprobanteResponse> autorizarComprobanteAsync(WsmtxcaProd.autorizarComprobanteRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.autorizarComprobanteResponse> autorizarComprobanteAsync(MTXCAHomo.autorizarComprobanteRequest request)
         {
             return base.Channel.autorizarComprobanteAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.solicitarCAEAResponse> solicitarCAEAAsync(WsmtxcaProd.solicitarCAEARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.solicitarCAEAResponse> solicitarCAEAAsync(MTXCAHomo.solicitarCAEARequest request)
         {
             return base.Channel.solicitarCAEAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.informarComprobanteCAEAResponse> informarComprobanteCAEAAsync(WsmtxcaProd.informarComprobanteCAEARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.informarComprobanteCAEAResponse> informarComprobanteCAEAAsync(MTXCAHomo.informarComprobanteCAEARequest request)
         {
             return base.Channel.informarComprobanteCAEAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarUltimoComprobanteAutorizadoResponse> consultarUltimoComprobanteAutorizadoAsync(WsmtxcaProd.consultarUltimoComprobanteAutorizadoRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarUltimoComprobanteAutorizadoResponse> consultarUltimoComprobanteAutorizadoAsync(MTXCAHomo.consultarUltimoComprobanteAutorizadoRequest request)
         {
             return base.Channel.consultarUltimoComprobanteAutorizadoAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarComprobanteResponse> consultarComprobanteAsync(WsmtxcaProd.consultarComprobanteRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarComprobanteResponse> consultarComprobanteAsync(MTXCAHomo.consultarComprobanteRequest request)
         {
             return base.Channel.consultarComprobanteAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposComprobanteResponse> consultarTiposComprobanteAsync(WsmtxcaProd.consultarTiposComprobanteRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarTiposComprobanteResponse> consultarTiposComprobanteAsync(MTXCAHomo.consultarTiposComprobanteRequest request)
         {
             return base.Channel.consultarTiposComprobanteAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposDocumentoResponse> consultarTiposDocumentoAsync(WsmtxcaProd.consultarTiposDocumentoRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarTiposDocumentoResponse> consultarTiposDocumentoAsync(MTXCAHomo.consultarTiposDocumentoRequest request)
         {
             return base.Channel.consultarTiposDocumentoAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarAlicuotasIVAResponse> consultarAlicuotasIVAAsync(WsmtxcaProd.consultarAlicuotasIVARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarAlicuotasIVAResponse> consultarAlicuotasIVAAsync(MTXCAHomo.consultarAlicuotasIVARequest request)
         {
             return base.Channel.consultarAlicuotasIVAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarCondicionesIVAResponse> consultarCondicionesIVAAsync(WsmtxcaProd.consultarCondicionesIVARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarCondicionesIVAResponse> consultarCondicionesIVAAsync(MTXCAHomo.consultarCondicionesIVARequest request)
         {
             return base.Channel.consultarCondicionesIVAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarMonedasResponse> consultarMonedasAsync(WsmtxcaProd.consultarMonedasRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarMonedasResponse> consultarMonedasAsync(MTXCAHomo.consultarMonedasRequest request)
         {
             return base.Channel.consultarMonedasAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarCotizacionMonedaResponse> consultarCotizacionMonedaAsync(WsmtxcaProd.consultarCotizacionMonedaRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarCotizacionMonedaResponse> consultarCotizacionMonedaAsync(MTXCAHomo.consultarCotizacionMonedaRequest request)
         {
             return base.Channel.consultarCotizacionMonedaAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarUnidadesMedidaResponse> consultarUnidadesMedidaAsync(WsmtxcaProd.consultarUnidadesMedidaRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarUnidadesMedidaResponse> consultarUnidadesMedidaAsync(MTXCAHomo.consultarUnidadesMedidaRequest request)
         {
             return base.Channel.consultarUnidadesMedidaAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposTributoResponse> consultarTiposTributoAsync(WsmtxcaProd.consultarTiposTributoRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarTiposTributoResponse> consultarTiposTributoAsync(MTXCAHomo.consultarTiposTributoRequest request)
         {
             return base.Channel.consultarTiposTributoAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarPuntosVentaResponse> consultarPuntosVentaAsync(WsmtxcaProd.consultarPuntosVentaRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarPuntosVentaResponse> consultarPuntosVentaAsync(MTXCAHomo.consultarPuntosVentaRequest request)
         {
             return base.Channel.consultarPuntosVentaAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarPuntosVentaCAEResponse> consultarPuntosVentaCAEAsync(WsmtxcaProd.consultarPuntosVentaCAERequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarPuntosVentaCAEResponse> consultarPuntosVentaCAEAsync(MTXCAHomo.consultarPuntosVentaCAERequest request)
         {
             return base.Channel.consultarPuntosVentaCAEAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarPuntosVentaCAEAResponse> consultarPuntosVentaCAEAAsync(WsmtxcaProd.consultarPuntosVentaCAEARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarPuntosVentaCAEAResponse> consultarPuntosVentaCAEAAsync(MTXCAHomo.consultarPuntosVentaCAEARequest request)
         {
             return base.Channel.consultarPuntosVentaCAEAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.informarCAEANoUtilizadoResponse> informarCAEANoUtilizadoAsync(WsmtxcaProd.informarCAEANoUtilizadoRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.informarCAEANoUtilizadoResponse> informarCAEANoUtilizadoAsync(MTXCAHomo.informarCAEANoUtilizadoRequest request)
         {
             return base.Channel.informarCAEANoUtilizadoAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.informarCAEANoUtilizadoPtoVtaResponse> informarCAEANoUtilizadoPtoVtaAsync(WsmtxcaProd.informarCAEANoUtilizadoPtoVtaRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.informarCAEANoUtilizadoPtoVtaResponse> informarCAEANoUtilizadoPtoVtaAsync(MTXCAHomo.informarCAEANoUtilizadoPtoVtaRequest request)
         {
             return base.Channel.informarCAEANoUtilizadoPtoVtaAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarPtosVtaCAEANoInformadosResponse> consultarPtosVtaCAEANoInformadosAsync(WsmtxcaProd.consultarPtosVtaCAEANoInformadosRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarPtosVtaCAEANoInformadosResponse> consultarPtosVtaCAEANoInformadosAsync(MTXCAHomo.consultarPtosVtaCAEANoInformadosRequest request)
         {
             return base.Channel.consultarPtosVtaCAEANoInformadosAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarCAEAResponse> consultarCAEAAsync(WsmtxcaProd.consultarCAEARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarCAEAResponse> consultarCAEAAsync(MTXCAHomo.consultarCAEARequest request)
         {
             return base.Channel.consultarCAEAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarCAEAEntreFechasResponse> consultarCAEAEntreFechasAsync(WsmtxcaProd.consultarCAEAEntreFechasRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarCAEAEntreFechasResponse> consultarCAEAEntreFechasAsync(MTXCAHomo.consultarCAEAEntreFechasRequest request)
         {
             return base.Channel.consultarCAEAEntreFechasAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.autorizarAjusteIVAResponse> autorizarAjusteIVAAsync(WsmtxcaProd.autorizarAjusteIVARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.autorizarAjusteIVAResponse> autorizarAjusteIVAAsync(MTXCAHomo.autorizarAjusteIVARequest request)
         {
             return base.Channel.autorizarAjusteIVAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.informarAjusteIVACAEAResponse> informarAjusteIVACAEAAsync(WsmtxcaProd.informarAjusteIVACAEARequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.informarAjusteIVACAEAResponse> informarAjusteIVACAEAAsync(MTXCAHomo.informarAjusteIVACAEARequest request)
         {
             return base.Channel.informarAjusteIVACAEAAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarTiposDatosAdicionalesResponse> consultarTiposDatosAdicionalesAsync(WsmtxcaProd.consultarTiposDatosAdicionalesRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarTiposDatosAdicionalesResponse> consultarTiposDatosAdicionalesAsync(MTXCAHomo.consultarTiposDatosAdicionalesRequest request)
         {
             return base.Channel.consultarTiposDatosAdicionalesAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarActividadesVigentesResponse> consultarActividadesVigentesAsync(WsmtxcaProd.consultarActividadesVigentesRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarActividadesVigentesResponse> consultarActividadesVigentesAsync(MTXCAHomo.consultarActividadesVigentesRequest request)
         {
             return base.Channel.consultarActividadesVigentesAsync(request);
         }
         
-        public System.Threading.Tasks.Task<WsmtxcaProd.consultarCondicionesIVAReceptorResponse> consultarCondicionesIVAReceptorAsync(WsmtxcaProd.consultarCondicionesIVAReceptorRequest request)
+        public System.Threading.Tasks.Task<MTXCAHomo.consultarCondicionesIVAReceptorResponse> consultarCondicionesIVAReceptorAsync(MTXCAHomo.consultarCondicionesIVAReceptorRequest request)
         {
             return base.Channel.consultarCondicionesIVAReceptorAsync(request);
         }
@@ -4253,7 +4253,7 @@ namespace WsmtxcaProd
         {
             if ((endpointConfiguration == EndpointConfiguration.MTXCAServiceHttpSoap11Endpoint))
             {
-                return new System.ServiceModel.EndpointAddress("https://serviciosjava.afip.gob.ar/wsmtxca/services/MTXCAService");
+                return new System.ServiceModel.EndpointAddress("https://fwshomo.afip.gov.ar/wsmtxca/services/MTXCAService");
             }
             throw new System.InvalidOperationException(string.Format("Could not find endpoint with name \'{0}\'.", endpointConfiguration));
         }
