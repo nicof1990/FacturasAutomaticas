@@ -102,7 +102,6 @@ namespace FacturasAutomaticas.Services
             det.ImpNeto =
                 request.ImpNeto;
 
-            det.ImpOpEx = 0;
 
             det.ImpTrib = 0;
 
@@ -129,21 +128,11 @@ namespace FacturasAutomaticas.Services
                     ? new WSFEV1Prod.FECAERequest()
                     : new WSFEV1Homo.FECAERequest();
 
-            caeRequest.FeCabReq = cab;
-            caeRequest.FeDetReq = new[] { det }; ;
+      
 
-            requestBody.FeCAEReq =
-                caeRequest;
+            var response = new ComprobanteEmitidaResponse();
 
-            soapRequest.Body =
-                requestBody;
-
-            var response =
-                await client
-                    .FECAESolicitarAsync(
-                        soapRequest);
-
-            var errors = response.arrayErrores?.FirstOrDefault();
+            var errors = comprobanteAutorizado.arrayErrores?.FirstOrDefault();
 
             if (errors != null)
             {
