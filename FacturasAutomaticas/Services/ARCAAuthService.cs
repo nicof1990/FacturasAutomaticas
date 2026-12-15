@@ -220,7 +220,7 @@ namespace FacturasAutomaticas.Services
     <generationTime>{generationTime}</generationTime>
     <expirationTime>{expirationTime}</expirationTime>
   </header>
-  <service>wsmtxca</service>
+  <service>wsfe</service>
 </loginTicketRequest>
 """;
         }

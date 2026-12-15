@@ -104,6 +104,7 @@ namespace FacturasAutomaticas.Interfaces
 
                     ImpTotal = total,
                     ImpNeto = neto,
+                    ImpIva = iva,
 
                     Items = arcaItems
                 };

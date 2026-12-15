@@ -2,6 +2,7 @@
 using FacturasAutomaticas.Models;
 using FacturasAutomaticas.Services.Interfaces;
 using MTXCAHomo;
+using WSFEV1Homo;
 
 namespace FacturasAutomaticas.Services
 {
@@ -24,130 +25,147 @@ namespace FacturasAutomaticas.Services
      await _auth
          .ObtenerTokenYSign();
 
-            dynamic client2 = new MTXCAHomo.MTXCAServicePortTypeClient();
-
             dynamic client =
                 CertificadoStore.EsProduccion
                     ? new WSFEV1Prod.ServiceSoapClient(WSFEV1Prod.ServiceSoapClient.EndpointConfiguration.ServiceSoap)
                     : new WSFEV1Homo.ServiceSoapClient(WSFEV1Homo.ServiceSoapClient.EndpointConfiguration.ServiceSoap);
 
-            dynamic soapRequest =
-                CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.FECAESolicitarRequest()
-                    : new WSFEV1Homo.FECAESolicitarRequest();
+            dynamic authRequest =
+    CertificadoStore.EsProduccion
+        ? new WSFEV1Prod.FEAuthRequest()
+        : new WSFEV1Homo.FEAuthRequest();
 
-            dynamic requestBody =
-                CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.FECAESolicitarRequestBody()
-                    : new WSFEV1Homo.FECAESolicitarRequestBody();
-
-            dynamic authWSFEV = CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.FEAuthRequest()
-                    : new WSFEV1Homo.FEAuthRequest();
-
-            requestBody.Auth = authWSFEV;
-
-            requestBody.Auth.Token =
+            authRequest.Token =
                 auth.Token;
 
-            requestBody.Auth.Sign =
+            authRequest.Sign =
                 auth.Sign;
 
-            requestBody.Auth.Cuit =
+            authRequest.Cuit =
                 long.Parse(
                     _config["Arca:CUITRep"]!);
 
-            var fecha =
-                DateTime.Now
-                    .ToString("yyyyMMdd");
-
-            dynamic cab =
-                CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.FECAECabRequest()
-                    : new WSFEV1Homo.FECAECabRequest();
-
-            cab.CantReg = 1;
-            cab.PtoVta = ARCAConstants.PuntoVenta;
-            cab.CbteTipo = request.TipoComprobante;
-
-            dynamic det =
+            dynamic detalle =
                 CertificadoStore.EsProduccion
                     ? new WSFEV1Prod.FECAEDetRequest()
                     : new WSFEV1Homo.FECAEDetRequest();
 
-            det.Concepto = 1;
+            detalle.Concepto = 1;
 
-            det.DocTipo =
-                request.DocTipo;
+            detalle.DocTipo = 99;
+            detalle.DocNro = 0;
 
-            det.DocNro =
-                request.DocNro;
-
-            det.CbteDesde =
+            detalle.CbteDesde =
                 request.NumeroComprobante;
 
-            det.CbteHasta =
+            detalle.CbteHasta =
                 request.NumeroComprobante;
 
-            det.CbteFch =
-                fecha;
+            detalle.CbteFch =
+                DateTime.Now.ToString(
+                    "yyyyMMdd");
 
-            det.CondicionIVAReceptorId = 5;
+            detalle.ImpTotal =
+                (double)request.ImpTotal;
 
-            det.ImpTotal =
-                request.ImpTotal;
+            detalle.ImpTotConc = 0;
 
-            det.ImpTotConc = 0;
+            detalle.ImpNeto =
+                (double)request.ImpNeto;
 
-            det.ImpNeto =
-                request.ImpNeto;
+            detalle.ImpOpEx = 0;
 
+            detalle.ImpTrib = 0;
 
-            det.ImpTrib = 0;
+            detalle.ImpIVA =
+                (double)request.ImpIva;
 
-            det.ImpIVA =
-                request.ImpIva;
+            detalle.MonId = "PES";
 
-            det.MonId = "PES";
+            detalle.MonCotiz = 1;
 
-            det.MonCotiz = 1;
+            detalle.CondicionIVAReceptorId = 5;
 
-            dynamic alicuota =
-                CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.AlicIva()
-                    : new WSFEV1Homo.AlicIva();
-
-            alicuota.Id = 5;
-            alicuota.BaseImp = request.ImpNeto;
-            alicuota.Importe = request.ImpIva;
-
-            det.Iva = new[] { alicuota };
+            if (CertificadoStore.EsProduccion)
+            {
+                detalle.Iva =
+                    new WSFEV1Prod.AlicIva[]
+                    {
+            new WSFEV1Prod.AlicIva
+            {
+                Id = 5,
+                BaseImp =
+                    (double)request.ImpNeto,
+                Importe =
+                    (double)request.ImpIva
+            }
+                    };
+            }
+            else
+            {
+                detalle.Iva =
+                    new WSFEV1Homo.AlicIva[]
+                    {
+            new WSFEV1Homo.AlicIva
+            {
+                Id = 5,
+                BaseImp =
+                    (double)request.ImpNeto,
+                Importe =
+                    (double)request.ImpIva
+            }
+                    };
+            }
 
             dynamic caeRequest =
                 CertificadoStore.EsProduccion
                     ? new WSFEV1Prod.FECAERequest()
                     : new WSFEV1Homo.FECAERequest();
 
-            caeRequest.FeCabReq = cab;
+            dynamic cabecera =
+                CertificadoStore.EsProduccion
+                    ? new WSFEV1Prod.FECAECabRequest()
+                    : new WSFEV1Homo.FECAECabRequest();
 
-            caeRequest.FeDetReq =
-                new[]
-                {
-        det
-                };
+            cabecera.CantReg = 1;
 
-            requestBody.FeCAEReq =
-                caeRequest;
+            cabecera.PtoVta =
+                ARCAConstants.PuntoVenta;
 
-            soapRequest.Body =
-                requestBody;
+            cabecera.CbteTipo =
+                ARCAConstants.FacturaB;
+
+            caeRequest.FeCabReq =
+                cabecera;
+
+            if (CertificadoStore.EsProduccion)
+            {
+                caeRequest.FeDetReq =
+                    new WSFEV1Prod.FECAEDetRequest[]
+                    {
+            detalle
+                    };
+            }
+            else
+            {
+                caeRequest.FeDetReq =
+                    new WSFEV1Homo.FECAEDetRequest[]
+                    {
+            detalle
+                    };
+            }
 
             var response =
                 await client.FECAESolicitarAsync(
-                    soapRequest);
+                    authRequest, caeRequest);
 
+            var x = new WSFEV1Homo.ServiceSoapClient(WSFEV1Homo.ServiceSoapClient.EndpointConfiguration.ServiceSoap);
 
-            var errors = response.arrayErrores?.FirstOrDefault();
+            //FECAESolicitarResponse response2 = x.FECAESolicitarAsync(authRequest, caeRequest);
+
+            ComprobanteEmitidaResponse emitida = new ComprobanteEmitidaResponse();
+
+            var errors = response.Body.FECAESolicitarResult.Errors;
 
             if (errors != null)
             {
@@ -156,12 +174,31 @@ namespace FacturasAutomaticas.Services
                     Console.WriteLine($"{p.Name}: {p.GetValue(errors)}");
                 }
             }
+            if (response.Body
+                    .FECAESolicitarResult
+                    .FeDetResp != null
+                &&
+                response.Body
+                    .FECAESolicitarResult
+                    .FeDetResp.Length > 0)
+            {
+                var responseDetalle =
+                    response.Body
+                        .FECAESolicitarResult
+                        .FeDetResp[0];
 
-            response.Cae = response.response.CAE;
-            response.NumeroComprobante = response.response.numeroComprobante;
-            response.VencimientoCae = response.response.fechaVencimientoCAE;
+                emitida.Cae =
+                    Convert.ToInt64( responseDetalle.CAE);
 
-            return response;
+                emitida.NumeroComprobante =
+                    (int)responseDetalle.CbteDesde;
+
+                emitida.VencimientoCae =
+                    new DateTime(Convert.ToInt32(responseDetalle.CAEFchVto.Substring(0, 4)), Convert.ToInt32(responseDetalle.CAEFchVto.Substring(4, 2)), 
+                    Convert.ToInt32(responseDetalle.CAEFchVto.Substring(6)));
+            }
+
+            return emitida;
         }
 
         public async Task<long> ObtenerUltimoComprobante(int puntoVenta, int tipoComprobante)
@@ -177,49 +214,30 @@ namespace FacturasAutomaticas.Services
                     : new WSFEV1Homo.ServiceSoapClient(
                         WSFEV1Homo.ServiceSoapClient.EndpointConfiguration.ServiceSoap);
 
-            dynamic request =
-                CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.FECompUltimoAutorizadoRequest()
-                    : new WSFEV1Homo.FECompUltimoAutorizadoRequest();
-
-            dynamic body =
-                CertificadoStore.EsProduccion
-                    ? new WSFEV1Prod.FECompUltimoAutorizadoRequestBody()
-                    : new WSFEV1Homo.FECompUltimoAutorizadoRequestBody();
-
-            dynamic auth =
+            dynamic authRequest =
                 CertificadoStore.EsProduccion
                     ? new WSFEV1Prod.FEAuthRequest()
                     : new WSFEV1Homo.FEAuthRequest();
 
-            auth.Token =
+            var x = new WSFEV1Homo.ServiceSoapClient(
+                        WSFEV1Homo.ServiceSoapClient.EndpointConfiguration.ServiceSoap);
+
+            authRequest.Token =
                 credenciales.Token;
 
-            auth.Sign =
+            authRequest.Sign =
                 credenciales.Sign;
 
-            auth.Cuit =
+            authRequest.Cuit =
                 long.Parse(
                     _config["Arca:CUITRep"]!);
-
-            body.Auth =
-                auth;
-
-            body.PtoVta =
-                ARCAConstants.PuntoVenta;
-
-            body.CbteTipo =
-                ARCAConstants.FacturaB;
-
-            request.Body =
-                body;
 
             dynamic result =
                 await client
                     .FECompUltimoAutorizadoAsync(
-                        request);
+                        authRequest, ARCAConstants.PuntoVenta, ARCAConstants.FacturaB);
 
-            return ++result.numeroComprobante;
+            return ++result.Body.FECompUltimoAutorizadoResult.CbteNro;
         }
     }
 }
